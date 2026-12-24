@@ -1,0 +1,44 @@
+# HGreat's SensorHarbor (Beta)
+
+> **Beta:** SensorHarbor ist neu. Melde Fehler gern über die Issues.
+
+**Temperaturen, Lüfter, Takt, Leistung und FPS auf frei gestaltbaren Panels.**
+Für das App-Fenster, ein kleines Display im Gehäuse, den zweiten Bildschirm oder dein Handy und Tablet im Heimnetz.
+
+*Hardware sensor panels for Windows: temperatures, fans, clocks, power and FPS on panels you design yourself. The interface is currently in German only.*
+
+## Funktionen
+
+- **Baukasten:** Werte, Rundinstrumente, Balken, Verläufe, Lüfter, Symbole und eigene Bilder frei anordnen, mit Rückgängig, Speichern und Verwerfen
+- **11 Vorlagen**, darunter vier mit besonders vielen Werten. Beim Anlegen siehst du eine Vorschau und für welche Auflösungen die Vorlage geeignet ist
+- **Dein PC:** alle wichtigen Werte im Bild deines Rechners, auch wie viel SensorHarbor selbst verbraucht
+- **Mehrere Bildschirme:** je Panel ein Bildschirm, Start mit Windows
+- **Handy und Tablet:** Panels im Browser, nur im Heimnetz und nur mit Schlüssel (anfangs aus)
+- **Warnungen**, Verlauf über 10 Minuten, einstellbare Aktualisierung und weiche Übergänge
+- **Harbor-Familie:** zeigt und steuert Musik aus TuneHarbor, zeigt Werte aus HealthHarbor
+
+## Installation
+
+**Windows 10/11 (64-bit):** `SensorHarbor-Setup-x.y.z.exe` aus dem [neuesten Release](https://github.com/Team-HGreat/sensorharbor/releases/latest). Neue Versionen lädt die App selbst, installiert wird auf Knopfdruck.
+
+Das Setup ist nicht signiert. Windows SmartScreen kann deshalb warnen: „Weitere Informationen“, dann „Trotzdem ausführen“.
+
+## Gut zu wissen
+
+- **Sensor-Treiber:** Für CPU-Temperatur, Lüfter und Spannungen braucht es den Treiber [PawnIO](https://pawnio.eu). Er liegt nicht bei. SensorHarbor lädt ihn erst, wenn du in den Einstellungen darauf klickst, direkt vom Hersteller.
+- **Adminrechte:** Nur der kleine Sensor-Helfer läuft mit Adminrechten. Er liest nur und nimmt keine Befehle an.
+- **Datenschutz:** SensorHarbor sammelt und verschickt keine Daten über dich oder deinen PC. Ins Internet geht die App nur für die Suche nach Updates und auf Knopfdruck für den Sensor-Treiber, beides bei GitHub. Dabei sieht GitHub wie bei jedem Abruf deine IP-Adresse.
+- Welche Werte es gibt, hängt von deiner Hardware ab. Lüfter ordnest du bei manchen Mainboards einmal selbst zu.
+- Alle Angaben ohne Gewähr. SensorHarbor zeigt nur an und regelt weder Lüfter noch Spannungen.
+
+## Lizenzen
+
+Gemessen wird mit [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL-2.0, enthält [PawnIO.Modules](https://github.com/namazso/PawnIO.Modules), LGPL-2.1) und [PresentMon](https://github.com/GameTechDev/PresentMon) (MIT). Alle Lizenztexte stehen in `LIZENZEN.txt` im Programmordner unter `resources`. Der Quelltext von PawnIO.Modules liegt jedem Release bei.
+
+Produktnamen gehören ihren jeweiligen Inhabern. SensorHarbor steht mit ihnen in keiner Verbindung.
+
+---
+
+Ein Hafen, viele Werkzeuge. **[Mehr aus der Harbor-Familie →](https://harbor.team-hgreat.com.de/)**
+
+© 2026 Team HGreat
