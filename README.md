@@ -5,7 +5,7 @@
 **Temperaturen, Lüfter, Takt, Leistung und FPS auf frei gestaltbaren Panels.**
 Für das App-Fenster, ein kleines Display im Gehäuse, den zweiten Bildschirm oder dein Handy und Tablet im Heimnetz.
 
-*Hardware sensor panels for Windows: temperatures, fans, clocks, power and FPS on panels you design yourself. The interface is currently in German only.*
+*Hardware sensor panels for Windows: temperatures, fans, clocks, power and FPS on panels you design yourself. Interface in English, German, Spanish, French and Italian.*
 
 ## Funktionen
 
@@ -18,6 +18,7 @@ Für das App-Fenster, ein kleines Display im Gehäuse, den zweiten Bildschirm od
 - **Server:** Auslastung, Temperatur, Festplatten und Container deines eigenen Servers
 - **Animierter Hafen** als Kachel oder Hintergrund. Er hält beim Spielen an, auf Handy und Tablet steht er
 - **Warnungen**, Verlauf über 10 Minuten, einstellbare Aktualisierung und weiche Übergänge
+- **Fünf Sprachen:** Deutsch, Englisch, Spanisch, Französisch und Italienisch
 - **Harbor-Familie:** zeigt und steuert Musik aus TuneHarbor, zeigt Werte aus HealthHarbor
 
 ## Installation
