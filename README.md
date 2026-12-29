@@ -10,6 +10,8 @@ Für das App-Fenster, ein kleines Display im Gehäuse, den zweiten Bildschirm od
 ## Funktionen
 
 - **Baukasten:** Werte, Rundinstrumente, Balken, Verläufe, Lüfter, Symbole und eigene Bilder frei anordnen, mit Rückgängig, Speichern und Verwerfen
+- **Panel-Werft:** Messwerte, Farben und Hintergrund wählen, jede Kachel einzeln anpassen, fertig
+- **Ampelfarben** mit eigenen Grenzen, 16 fertige Elemente und automatisch erkannte Gerätenamen
 - **12 Vorlagen**, darunter vier mit besonders vielen Werten. Beim Anlegen siehst du eine Vorschau und für welche Auflösungen die Vorlage geeignet ist
 - **Dein PC:** alle wichtigen Werte im Bild deines Rechners, auch wie viel SensorHarbor selbst verbraucht
 - **Mehrere Bildschirme:** je Panel ein Bildschirm, Start mit Windows
@@ -17,6 +19,7 @@ Für das App-Fenster, ein kleines Display im Gehäuse, den zweiten Bildschirm od
 - **Wetter:** Werte deiner eigenen Wetterstation über Home Assistant oder für einen Ort von Open-Meteo.com, frei wählbar
 - **Server:** Auslastung, Temperatur, Festplatten und Container deines eigenen Servers
 - **Animierter Hafen** als Kachel oder Hintergrund. Er hält beim Spielen an, auf Handy und Tablet steht er
+- **Matrix-Animation** als Kachel oder Hintergrund
 - **Warnungen**, Verlauf über 10 Minuten, einstellbare Aktualisierung und weiche Übergänge
 - **Fünf Sprachen:** Deutsch, Englisch, Spanisch, Französisch und Italienisch
 - **Harbor-Familie:** zeigt und steuert Musik aus TuneHarbor, zeigt Werte aus HealthHarbor
