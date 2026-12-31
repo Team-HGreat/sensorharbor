@@ -18,6 +18,7 @@ Für das App-Fenster, ein kleines Display im Gehäuse, den zweiten Bildschirm od
 - **Handy und Tablet:** Panels im Browser, nur im Heimnetz und nur mit Schlüssel (anfangs aus)
 - **Wetter:** Werte deiner eigenen Wetterstation über Home Assistant oder für einen Ort von Open-Meteo.com, frei wählbar
 - **Server:** Auslastung, Temperatur, Festplatten und Container deines eigenen Servers
+- **Andere Apps und Geräte:** 3D-Drucker mit Moonraker, QNAP-NAS, ungelesene Mails (IMAP), Nutzung von Claude Code und eigene Widgets für jede Adresse, die JSON liefert. Alles nur lesend
 - **Animierter Hafen** als Kachel oder Hintergrund. Er hält beim Spielen an, auf Handy und Tablet steht er
 - **Matrix-Animation** als Kachel oder Hintergrund
 - **Warnungen**, Verlauf über 10 Minuten, einstellbare Aktualisierung und weiche Übergänge
@@ -36,7 +37,7 @@ Das Setup ist nicht signiert. Windows SmartScreen kann deshalb warnen: „Weiter
 
 - **Sensor-Treiber:** Für CPU-Temperatur, Lüfter und Spannungen braucht es den Treiber [PawnIO](https://pawnio.eu). Er liegt nicht bei. SensorHarbor lädt ihn erst, wenn du in den Einstellungen darauf klickst, direkt vom Hersteller.
 - **Adminrechte:** Nur der kleine Sensor-Helfer läuft mit Adminrechten. Er liest nur und nimmt keine Befehle an.
-- **Datenschutz:** SensorHarbor sammelt und verschickt keine Daten über dich oder deinen PC. Ins Internet geht die App nur für die Suche nach Updates und auf Knopfdruck für den Sensor-Treiber, beides bei GitHub, und bei eingeschaltetem Wetter zu Open-Meteo.com. Open-Meteo bekommt dabei den gesuchten Ort und seine Lage, bei einer eigenen Station nur auf Wunsch und auf etwa einen Kilometer gerundet. GitHub und Open-Meteo sehen wie bei jedem Abruf deine IP-Adresse.
+- **Datenschutz:** SensorHarbor sammelt und verschickt keine Daten über dich oder deinen PC. Ins Internet geht die App nur für die Suche nach Updates und auf Knopfdruck für den Sensor-Treiber, beides bei GitHub, und bei eingeschaltetem Wetter zu Open-Meteo.com. Open-Meteo bekommt dabei den gesuchten Ort und seine Lage, bei einer eigenen Station nur auf Wunsch und auf etwa einen Kilometer gerundet. Richtest du Mail ein, fragt die App deinen Mailserver ab, eigene Widgets nur die Adressen, die du selbst einträgst. Kennwörter und Schlüssel bleiben verschlüsselt auf deinem PC. GitHub und Open-Meteo sehen wie bei jedem Abruf deine IP-Adresse.
 - Welche Werte es gibt, hängt von deiner Hardware ab. Lüfter ordnest du bei manchen Mainboards einmal selbst zu.
 - Alle Angaben ohne Gewähr. SensorHarbor zeigt nur an und regelt weder Lüfter noch Spannungen.
 
@@ -46,7 +47,7 @@ Gemessen wird mit [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor
 
 Wetterdaten: [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0), Ortssuche: GeoNames (CC BY 4.0).
 
-Produktnamen gehören ihren jeweiligen Inhabern. SensorHarbor steht mit ihnen in keiner Verbindung.
+Produktnamen wie Creality, QNAP, Gmail und Claude gehören ihren jeweiligen Inhabern. SensorHarbor steht mit ihnen in keiner Verbindung.
 
 ---
 
